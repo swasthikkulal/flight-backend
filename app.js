@@ -13,7 +13,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-mongoose.connect("mongodb://localhost:27017/airlineDB", {
+mongoose.connect("mongodb+srv://swasthik126_db_user:wOKe7LOCdxXnYhzf@instagram.xnjjk94.mongodb.net/airlineDB", {
   useNewUrlParser: true,
   useUnifiedTopology: true,
 });
